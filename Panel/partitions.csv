@@ -1,0 +1,4 @@
+# Name, Type, SubType, Offset, Size
+panel, app, factory, 0x900000, 0x300000
+nvs, data, nvs, 0xf20000, 0x6000
+coredump, data, coredump, 0xff0000, 0x10000

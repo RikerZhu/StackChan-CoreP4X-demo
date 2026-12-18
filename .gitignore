@@ -1,0 +1,6 @@
+/build/
+.DS_Store
+__pycache__/
+/idle.png
+/wave.png
+/home-set.gif
